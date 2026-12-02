@@ -1,0 +1,12 @@
+{
+  "name": "cuaderno-azul-auditoria",
+  "private": true,
+  "type": "module",
+  "description": "Auditoría reproducible de la web y el juego de Cuaderno Azul",
+  "scripts": {
+    "auditar": "node auditar.mjs https://www.cuadernoazul.com/"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1"
+  }
+}
