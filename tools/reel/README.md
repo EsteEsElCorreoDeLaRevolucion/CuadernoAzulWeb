@@ -18,3 +18,14 @@ Nota sobre la web: en móvil el vídeo del flyer muestra una de sus 4 láminas, 
 - `rodaje3.js` + `lib2.js`: rodaje con grabadora sincronizada por fotograma (cada movimiento se calcula a partir del tiempo exacto del fotograma, sin temblor). La Preventa queda centrada (scrollY 640), con tres deslizamientos del carrusel a compás. La llave usa el verso 44.
 - `trans.py`: transición parallax personalizada para `xfade` (la escena que sale se desplaza al 30 % y se oscurece; la que entra cubre con una sombra suave).
 - `editar3.py`: monta los planos sobre la rejilla de compases de *Directorio_KÑW.mp3* (pulso 0,522 s, compás 2,088 s, la melodía arranca en 5,256 s). El clic al logo cae sobre el último timbre (5,13 s), y cada corte ocurre en un compás. El audio debe estar en `./audio/Directorio_KNW.mp3`; no se versiona.
+
+## v4 / final (59 s)
+
+- `rodaje4.js`: la portada con versos (el dedo se arrastra con eventos táctiles reales) y el logo en alta resolución (`entregas/logo_hd.png`).
+  - El lienzo de letras se graba a 3×.
+  - El flyer sigue un guion de velocidad (`flyerPlan`): lluvia a 1×, acumulación acelerada y caída a 2×. Un control corrige la deriva en cada fotograma.
+  - La fila de videos se desliza hasta posiciones exactas del imán.
+  - I empieza en su capitular y J reproduce el cierre del tráiler.
+  - `ONLY=c1,c3` graba solo esos planos.
+- `editar4.py`: cortes en los compases 12, 18, 21 y 23, con final en 59,0 s. Reutiliza la llave (`clips5/c2.mkv`) de v3.
+- El informe de revisión está en `docs/reel/2026-12-05_informe_reel_final.md`.

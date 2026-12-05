@@ -32,7 +32,7 @@ const shim = (K) => {
   const fix = (v) => { try { v.defaultPlaybackRate = 1 / K; v.playbackRate = 1 / K; } catch (e) {} };
   const op = HTMLMediaElement.prototype.play;
   HTMLMediaElement.prototype.play = function () { fix(this); return op.apply(this, arguments); };
-  document.addEventListener('ratechange', (e) => { const v = e.target; if (Math.abs(v.playbackRate - 1 / K) > 1e-6) fix(v); }, true);
+  document.addEventListener('ratechange', (e) => { const v = e.target; if (window.__rateLibre) return; if (Math.abs(v.playbackRate - 1 / K) > 1e-6) fix(v); }, true);
 };
 
 async function newPage() {

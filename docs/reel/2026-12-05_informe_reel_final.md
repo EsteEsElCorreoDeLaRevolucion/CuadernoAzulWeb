@@ -21,7 +21,10 @@ Todos los cortes son transiciones parallax de medio segundo, centradas en un com
 
 ### 1. Portada: no aparecían los versos
 - **Qué pasaba:** la web solo muestra un verso cuando el dedo (o el cursor) se mueve sobre la portada. En la versión anterior no había ningún toque antes del clic, así que solo se veían letras al azar.
-- **Ahora:** el dedo se arrastra dos veces (arriba y abajo), lejos del logo. Aparecen dos versos que se pueden leer completos y se desvanecen como lo hace la web. El toque al logo deja un tercer verso que se va con la portada.
+- **Ahora:** el dedo se arrastra dos veces (arriba y abajo), lejos del logo, y aparecen dos versos que se leen completos. El toque al logo deja un tercer verso, que se va con la portada. Los versos los elige la web al azar. En esta toma salieron:
+  - «Ahora que ya pasó la tormenta: ¿Quién me devolverá ese aire fresco?», el mismo verso 44 que luego escribe la llave, así que funciona como un adelanto;
+  - «Sembrar sueños / gota a gota / en el fondo del mar»;
+  - «Este libro te mira cuando dejas de leerlo».
 
 ### 2. Portada: logo y letras borrosos
 - **Logo:** el archivo `logo.png` mide 170 × 171 px y se muestra a 220 px. En un teléfono de densidad 3× eso equivale a ampliarlo casi 4 veces, y por eso se ve borroso. Lo redibujé a 1360 × 1368 px, con bordes limpios y los colores originales (`entregas/logo_hd.png`), y es el que aparece en el video.
@@ -55,7 +58,7 @@ Todos los cortes son transiciones parallax de medio segundo, centradas en un com
 ### 8. Otros puntos que se mantienen
 - **Sin textos agregados ni WhatsApp.** El botón «Reservar ejemplar» se ve, pero no se toca.
 - **Verso de la llave:** 44/100, «Ahora que ya pasó / la tormenta: / ¿Quién / me devolverá / ese aire fresco?». La llave y el verso son la misma toma que aprobaste en la versión anterior.
-- **Desplazamientos:** cada fotograma se toma en su instante exacto, así que no hay temblor. En los cuatro planos regrabados no se repitió ningún fotograma.
+- **Desplazamientos:** cada fotograma se toma en su instante exacto, así que no hay temblor. Revisé el video final fotograma a fotograma: ningún desplazamiento ni deslizamiento tiene un fotograma congelado ni un salto aislado. Los únicos saltos aislados son el parpadeo de las letras de la portada (cada 0,65 s, como en la web), el clic y el cambio de imagen de las pestañas.
 
 ## Arreglos recomendados para la web
 
