@@ -12,3 +12,9 @@ Por qué captura fotograma a fotograma: el screencast de Chromium entrega 360×6
 `node rodaje2.js` y `python3 editar2.py`: intro → P. Preventa (las 4 láminas del flyer, deslizando) → el libro 3D que gira, se detiene con un toque y se abre → D. la llave → E. videos → I. una letra → J. el tráiler. Sin textos añadidos; fundido final al azul #39499c.
 
 Nota sobre la web: en móvil el vídeo del flyer muestra una de sus 4 láminas, exactamente el 25 % de su superficie, y la página lo reproduce solo con umbral 0,25. Queda justo en el límite y el vídeo se pausa en su primer fotograma. `rodaje2.js` baja ese umbral a 0,2 solo durante la grabación. En la web convendría usar `threshold: 0.2` (o observar `.flyer-pista` en lugar del vídeo).
+
+## v3 (con música y transiciones parallax)
+
+- `rodaje3.js` + `lib2.js`: rodaje con grabadora sincronizada por fotograma (cada movimiento se calcula a partir del tiempo exacto del fotograma, sin temblor). La Preventa queda centrada (scrollY 640), con tres deslizamientos del carrusel a compás. La llave usa el verso 44.
+- `trans.py`: transición parallax personalizada para `xfade` (la escena que sale se desplaza al 30 % y se oscurece; la que entra cubre con una sombra suave).
+- `editar3.py`: monta los planos sobre la rejilla de compases de *Directorio_KÑW.mp3* (pulso 0,522 s, compás 2,088 s, la melodía arranca en 5,256 s). El clic al logo cae sobre el último timbre (5,13 s), y cada corte ocurre en un compás. El audio debe estar en `./audio/Directorio_KNW.mp3`; no se versiona.
