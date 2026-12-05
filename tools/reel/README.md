@@ -38,3 +38,12 @@ Nota sobre la web: en móvil el vídeo del flyer muestra una de sus 4 láminas, 
   - La Preventa dura un compás por lámina y el flyer va a 1,15×.
   - D se graba de nuevo y se corta 1,4 s después del verso.
 - `editar5.py`: cortes en los compases 7, 12, 15 y 17.
+
+## Entregas en alta calidad y horizontal
+
+- `master5.py`: máster sin pérdida (FFV1 RGB + PCM) del montaje v5.
+- Vertical HQ (`entregas/Cuaderno_Azul_Reel_vertical_HQ_1080x1920.mp4`): codificado desde el máster con x264 CRF 12, preset `slower` y AAC 320 kb/s.
+- Horizontal (`entregas/Cuaderno_Azul_Reel_horizontal_1920x1080.mp4`):
+  - `fondo_horizontal.py` genera el fondo y las sombras;
+  - `horizontal.py` coloca el Reel al centro (562×1000) y, a los lados, las láminas 4:5 del flyer «Preventa» y «S/ 66» (560×700), con CRF 14.
+  - Las láminas aparecen con la melodía (5,2 s), su lluvia corre a 1,159× y al final sus letras caen hasta dejarlas limpias.
