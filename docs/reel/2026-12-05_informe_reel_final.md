@@ -1,4 +1,4 @@
-# Reel «Cuaderno Azul» — informe de revisión (versión final, 59 s)
+# Reel «Cuaderno Azul» — informe de revisión (versión final, 46,5 s)
 
 Revisé el video plano por plano y la página que muestra (www.cuadernoazul.com en un teléfono de 360 × 640). Para cada punto indico qué se veía, por qué pasaba y cómo queda ahora. Al final hay una lista de arreglos para la web: el video los aplica solo durante la grabación, pero la página real todavía los necesita.
 
@@ -6,37 +6,38 @@ Revisé el video plano por plano y la página que muestra (www.cuadernoazul.com 
 
 | Tramo | Tiempo | Qué se ve |
 |---|---|---|
-| Portada | 0,0 – 5,1 s | Letras de fondo; el dedo recorre la pantalla y aparecen versos. Suenan los dos timbres. |
-| Clic | 5,13 s | Toque en el logo justo al terminar el último timbre; la melodía entra en 5,26 s. |
+| Portada | 0,0 – 5,1 s | El dedo recorre la pantalla y aparecen versos: «Este libro te mira cuando dejas de leerlo», «Soy una gota / y la muerte / es un océano / sé que me está esperando» y «La espera de tu voz lo resuelve todo» (con el último timbre). |
+| Clic | 5,13 s | Toque en el logo al terminar el último timbre. Aparece «Al leer este verso, lo olvidarás todo» y la portada se va. La melodía entra en 5,26 s. |
 | A → P | 7,3 – 9,4 s | Baja suave (un compás) hasta la Preventa. |
-| P. Preventa | 9,4 – 30,3 s | El libro se abre → «Preventa» con la lluvia de letras → cita de Verástegui → S/ 66 (las letras se acumulan y luego caen hasta dejar el precio limpio). |
-| D. Dispositivo | 30,3 – 42,8 s | La llave va al contenedor y se escribe el verso 44/100. |
-| E. Escena | 42,8 – 49,1 s | Videos del recital; la fila se desliza dos veces. |
-| I. Ilustración | 49,1 – 53,3 s | Desde la capitular baja a las pestañas y toca la A (Pancho Muñante). |
-| J. Juego | 53,3 – 59,0 s | El tráiler en su cierre: «¿Serás tú?» y cuadernoazul.com/juega. Fundido al azul de la marca. |
+| P. Preventa | 9,4 – 19,9 s | Un compás por lámina: el libro abierto, «Preventa» con la lluvia de letras, la cita de Verástegui y S/ 66 (dos compases), siempre con letras cayendo. |
+| D. Dispositivo | 19,9 – 30,3 s | La llave va al contenedor y se escribe el verso 44/100. El corte llega 1,4 s después de que el verso termina. |
+| E. Escena | 30,3 – 36,6 s | Videos del recital; la fila se desliza dos veces. |
+| I. Ilustración | 36,6 – 40,8 s | Desde la capitular baja a las pestañas y toca la A (Pancho Muñante). |
+| J. Juego | 40,8 – 46,5 s | El tráiler en su cierre: «¿Serás tú?» y cuadernoazul.com/juega. Fundido al azul de la marca. |
 
 Todos los cortes son transiciones parallax de medio segundo, centradas en un compás de *Directorio KÑW* (compás de 2,088 s desde 5,256 s).
+
+## Cambios de la última revisión
+
+- **Versos de la portada:** antes salían al azar y el primero coincidió con el 44. Ahora son cuatro versos elegidos y distintos del 44, que solo aparece en la llave.
+- **Aro del dedo:** más pequeño (28 px), de línea fina y semitransparente, para que no distraiga.
+- **Preventa más ágil:** un compás por lámina, con S/ 66 en dos compases. La lluvia de letras va a 1,15× y se ve en las tres láminas azules. Se quitaron la acumulación acelerada y la caída final.
+- **D. Dispositivo:** el corte llega poco después de que se escribe el verso (antes quedaba 3,3 s quieto).
+- **Duración total:** 46,5 s.
 
 ## Hallazgos y correcciones
 
 ### 1. Portada: no aparecían los versos
 - **Qué pasaba:** la web solo muestra un verso cuando el dedo (o el cursor) se mueve sobre la portada. En la versión anterior no había ningún toque antes del clic, así que solo se veían letras al azar.
-- **Ahora:** el dedo se arrastra dos veces (arriba y abajo), lejos del logo, y aparecen dos versos que se leen completos. El toque al logo deja un tercer verso, que se va con la portada. Los versos los elige la web al azar. En esta toma salieron:
-  - «Ahora que ya pasó la tormenta: ¿Quién me devolverá ese aire fresco?», el mismo verso 44 que luego escribe la llave, así que funciona como un adelanto;
-  - «Sembrar sueños / gota a gota / en el fondo del mar»;
-  - «Este libro te mira cuando dejas de leerlo».
+- **Ahora:** el dedo se arrastra tres veces, lejos del logo, y el toque al logo deja un cuarto verso. Los cuatro están elegidos (en la web salen al azar) y ninguno repite el 44.
 
 ### 2. Portada: logo y letras borrosos
 - **Logo:** el archivo `logo.png` mide 170 × 171 px y se muestra a 220 px. En un teléfono de densidad 3× eso equivale a ampliarlo casi 4 veces, y por eso se ve borroso. Lo redibujé a 1360 × 1368 px, con bordes limpios y los colores originales (`entregas/logo_hd.png`), y es el que aparece en el video.
 - **Letras de fondo:** el lienzo de letras limita la densidad a 2× (`Math.min(devicePixelRatio, 2)`). En pantallas 3× se ve suave. En la grabación lo subí a 3×.
 
 ### 3. Preventa: la lluvia de letras casi no se veía
-- **Qué pasaba:** el video del flyer dura 60 s. Las letras llueven entre los segundos 4 y 14, luego quedan casi quietas hasta el 44, y entre el 44 y el 51 caen hasta dejar la lámina limpia. En la versión anterior se llegaba a S/ 66 cuando las letras ya estaban quietas.
-- **Ahora:** el video sigue un guion sincronizado con la música:
-  - el libro se abre al llegar;
-  - la lluvia ocurre sobre «Preventa» y sobre la cita;
-  - en S/ 66 la acumulación se acelera (unas 11 veces, con aceleración y frenado suaves);
-  - la caída final va al doble de velocidad y termina con el precio limpio antes del corte.
+- **Qué pasaba:** el video del flyer dura 60 s. Las letras llueven entre los segundos 4 y 14 y después casi no se mueven. En la primera versión se llegaba a las láminas azules cuando la lluvia ya había terminado.
+- **Ahora:** el video empieza al bajar a la Preventa y avanza a 1,15×. La lluvia cae sobre «Preventa», sobre la cita y sobre S/ 66, cada una durante un compás.
 - **Precisión:** el desfase medido entre lo planeado y lo grabado es de 0,01 s en promedio.
 
 ### 4. Preventa: la etiqueta «PREVENTA» se veía cortada
@@ -57,7 +58,7 @@ Todos los cortes son transiciones parallax de medio segundo, centradas en un com
 
 ### 8. Otros puntos que se mantienen
 - **Sin textos agregados ni WhatsApp.** El botón «Reservar ejemplar» se ve, pero no se toca.
-- **Verso de la llave:** 44/100, «Ahora que ya pasó / la tormenta: / ¿Quién / me devolverá / ese aire fresco?». La llave y el verso son la misma toma que aprobaste en la versión anterior.
+- **Verso de la llave:** 44/100, «Ahora que ya pasó / la tormenta: / ¿Quién / me devolverá / ese aire fresco?».
 - **Desplazamientos:** cada fotograma se toma en su instante exacto, así que no hay temblor. Revisé el video final fotograma a fotograma: ningún desplazamiento ni deslizamiento tiene un fotograma congelado ni un salto aislado. Los únicos saltos aislados son el parpadeo de las letras de la portada (cada 0,65 s, como en la web), el clic y el cambio de imagen de las pestañas.
 
 ## Arreglos recomendados para la web
@@ -72,5 +73,5 @@ Todos los cortes son transiciones parallax de medio segundo, centradas en un com
 
 - `entregas/Cuaderno_Azul_Como_reservar_Reel.mp4`: 1080 × 1920, H.264 High, yuv420p, BT.709, 30 fps constantes, CRF 18, `faststart`.
 - Audio: AAC 192 kb/s, 48 kHz, estéreo.
-- Duración: 59,0 s.
-- Guiones: `tools/reel/rodaje4.js` (grabación) y `tools/reel/editar4.py` (montaje).
+- Duración: 46,467 s.
+- Guiones: `tools/reel/rodaje5.js` (grabación) y `tools/reel/editar5.py` (montaje).

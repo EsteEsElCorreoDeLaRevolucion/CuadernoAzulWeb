@@ -29,3 +29,12 @@ Nota sobre la web: en móvil el vídeo del flyer muestra una de sus 4 láminas, 
   - `ONLY=c1,c3` graba solo esos planos.
 - `editar4.py`: cortes en los compases 12, 18, 21 y 23, con final en 59,0 s. Reutiliza la llave (`clips5/c2.mkv`) de v3.
 - El informe de revisión está en `docs/reel/2026-12-05_informe_reel_final.md`.
+
+## v5 (46,5 s)
+
+- `rodaje5.js`:
+  - Los versos de la portada son una lista fija; en la web salen al azar.
+  - El aro del dedo es más discreto.
+  - La Preventa dura un compás por lámina y el flyer va a 1,15×.
+  - D se graba de nuevo y se corta 1,4 s después del verso.
+- `editar5.py`: cortes en los compases 7, 12, 15 y 17.
